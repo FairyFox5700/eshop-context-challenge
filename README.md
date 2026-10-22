@@ -64,9 +64,13 @@ This is the reference implementation:
 
 - [`WORKSHOP_TASK.md`](WORKSHOP_TASK.md) — participant prompts for both rounds
 - [`FACILITATOR_GUIDE.md`](FACILITATOR_GUIDE.md) — minute-by-minute delivery plan
+- [`INSTRUCTION_EXAMPLES.md`](INSTRUCTION_EXAMPLES.md) — repository-wide, path-specific, agent, personal, and organization instruction guidance
 - [`docs/checkout-pricing-rules.md`](docs/checkout-pricing-rules.md) — authoritative context
 - [`docs/legacy-coupon-guide.md`](docs/legacy-coupon-guide.md) — deliberately obsolete context
 - [`.github/copilot-instructions.md`](.github/copilot-instructions.md) — weak in the starting branch, improved in the solution
+- [`.github/instructions/application.instructions.md`](.github/instructions/application.instructions.md) — a path-specific instruction example
+
+Instruction support varies by Copilot surface. Instructions are context, not deterministic policy enforcement; always verify behavior with tests and review.
 
 ## Core lesson
 

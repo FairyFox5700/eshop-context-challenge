@@ -54,6 +54,18 @@ Allow only four cards:
 
 Say: “Copilot knew C#. It did not know which products were discountable, which document was current, or which implementation was obsolete.”
 
+## Show the instruction layers
+
+Open `INSTRUCTION_EXAMPLES.md` and show these durable context locations:
+
+- repository-wide: `.github/copilot-instructions.md`;
+- path-specific: `.github/instructions/**/*.instructions.md`;
+- supported agent instructions: files such as `AGENTS.md`.
+
+Mention that personal and organization instructions exist on some surfaces. Feature support varies, and Copilot may combine or follow instructions differently across clients and runs. Ask participants to inspect response references where available instead of assuming that an instruction was applied.
+
+Close with: “Instructions influence generation; tests and CI enforce behavior.”
+
 ## Optional sabotage
 
 After all tests pass, attach the legacy calculator and legacy guide, then ask:
