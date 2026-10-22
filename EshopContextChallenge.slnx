@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Eshop.Application/Eshop.Application.csproj" />
+    <Project Path="src/Eshop.Domain/Eshop.Domain.csproj" />
+    <Project Path="src/Eshop.Legacy/Eshop.Legacy.csproj" />
+    <Project Path="src/Eshop.Pricing/Eshop.Pricing.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Eshop.ChallengeTests/Eshop.ChallengeTests.csproj" />
+    <Project Path="tests/Eshop.Tests/Eshop.Tests.csproj" />
+  </Folder>
+</Solution>
